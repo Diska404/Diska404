@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="224" viewBox="0 0 960 224" role="img" aria-labelledby="title">
+<title id="title">SOFTWARE — Python · WEB — TypeScript, React · FRAMEWORK — Next.js · EKSPLORASI — Jupyter · ANTARMUKA — Streamlit · AI SISTEM — ASR, LLM, TTS</title>
+<rect x="0.5" y="0.5" width="311.0" height="98" rx="10" fill="#17253a" stroke="#2d4261"/>
+<path d="M17.0 16h278.0" stroke="#6fe2ed" opacity=".45"/>
+<text x="17.0" y="48" fill="#6fe2ed" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" letter-spacing="0.8">SOFTWARE</text>
+<text x="17.0" y="78" fill="#eef6ff" font-family="system-ui, -apple-system, sans-serif" font-size="23" font-weight="630" letter-spacing="0">Python</text>
+<rect x="324.5" y="0.5" width="311.0" height="98" rx="10" fill="#17253a" stroke="#2d4261"/>
+<path d="M341.0 16h278.0" stroke="#6fe2ed" opacity=".45"/>
+<text x="341.0" y="48" fill="#6fe2ed" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" letter-spacing="0.8">WEB</text>
+<text x="341.0" y="78" fill="#eef6ff" font-family="system-ui, -apple-system, sans-serif" font-size="23" font-weight="630" letter-spacing="0">TypeScript, React</text>
+<rect x="648.5" y="0.5" width="311.0" height="98" rx="10" fill="#17253a" stroke="#2d4261"/>
+<path d="M665.0 16h278.0" stroke="#6fe2ed" opacity=".45"/>
+<text x="665.0" y="48" fill="#6fe2ed" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" letter-spacing="0.8">FRAMEWORK</text>
+<text x="665.0" y="78" fill="#eef6ff" font-family="system-ui, -apple-system, sans-serif" font-size="23" font-weight="630" letter-spacing="0">Next.js</text>
+<rect x="0.5" y="112.5" width="311.0" height="98" rx="10" fill="#17253a" stroke="#2d4261"/>
+<path d="M17.0 128h278.0" stroke="#6fe2ed" opacity=".45"/>
+<text x="17.0" y="160" fill="#6fe2ed" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" letter-spacing="0.8">EKSPLORASI</text>
+<text x="17.0" y="190" fill="#eef6ff" font-family="system-ui, -apple-system, sans-serif" font-size="23" font-weight="630" letter-spacing="0">Jupyter</text>
+<rect x="324.5" y="112.5" width="311.0" height="98" rx="10" fill="#17253a" stroke="#2d4261"/>
+<path d="M341.0 128h278.0" stroke="#6fe2ed" opacity=".45"/>
+<text x="341.0" y="160" fill="#6fe2ed" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" letter-spacing="0.8">ANTARMUKA</text>
+<text x="341.0" y="190" fill="#eef6ff" font-family="system-ui, -apple-system, sans-serif" font-size="23" font-weight="630" letter-spacing="0">Streamlit</text>
+<rect x="648.5" y="112.5" width="311.0" height="98" rx="10" fill="#17253a" stroke="#2d4261"/>
+<path d="M665.0 128h278.0" stroke="#6fe2ed" opacity=".45"/>
+<text x="665.0" y="160" fill="#6fe2ed" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" letter-spacing="0.8">AI SISTEM</text>
+<text x="665.0" y="190" fill="#eef6ff" font-family="system-ui, -apple-system, sans-serif" font-size="23" font-weight="630" letter-spacing="0">ASR, LLM, TTS</text>
+</svg>
