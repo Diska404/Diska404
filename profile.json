@@ -1,0 +1,74 @@
+{
+  "name": "Diska",
+  "style": "engineering",
+  "eyebrow": "TEKNIK INFORMATIKA",
+  "tagline": "Software · AI lokal · Computer vision",
+  "terminal_id": "diska / engineering",
+  "prompt": "> fokus --ringkas",
+  "terminal_line": "Desktop, web, dan sistem AI lokal",
+  "status": [
+    [
+      "APLIKASI",
+      "Desktop & web"
+    ],
+    [
+      "AI LOKAL",
+      "ASR, LLM, TTS"
+    ],
+    [
+      "PENGOLAHAN CITRA",
+      "Segmentasi k-means"
+    ]
+  ],
+  "technology": [
+    [
+      "SOFTWARE",
+      "Python"
+    ],
+    [
+      "WEB",
+      "TypeScript, React"
+    ],
+    [
+      "FRAMEWORK",
+      "Next.js"
+    ],
+    [
+      "EKSPLORASI",
+      "Jupyter"
+    ],
+    [
+      "ANTARMUKA",
+      "Streamlit"
+    ],
+    [
+      "AI SISTEM",
+      "ASR, LLM, TTS"
+    ]
+  ],
+  "footer": "DISKA · PORTOFOLIO ENGINEERING",
+  "themes": {
+    "dark": {
+      "base": "#111b2e",
+      "panel": "#17253a",
+      "line": "#2d4261",
+      "ink": "#eef6ff",
+      "dim": "#a9bfdd",
+      "accent": "#6fe2ed"
+    },
+    "light": {
+      "base": "#f2f8ff",
+      "panel": "#e9f3ff",
+      "line": "#b8cbe2",
+      "ink": "#142942",
+      "dim": "#526c88",
+      "accent": "#075a73"
+    }
+  },
+  "telemetry_accent": "#6fe2ed",
+  "featured_repositories": [
+    "Private_Assistant_AI",
+    "Private_Ecosystem_Web",
+    "Projek_Portofolio"
+  ]
+}

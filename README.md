@@ -1,15 +1,27 @@
-<img src="assets/profile/hero.svg" alt="Diska · Teknik Informatika, Software dan AI" width="1200">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/profile-v2/hero-dark-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-v2/hero-light-static.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-v2/hero-dark.svg">
+  <img src="assets/profile-v2/hero-light.svg" alt="Diska · Software · AI lokal · Computer vision" width="960">
+</picture>
 
 # Diska
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/typing-static.svg">
-  <img src="assets/profile/typing.svg" alt="Software engineering · AI · Computer vision" width="490">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/profile-v2/terminal-dark-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-v2/terminal-light-static.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-v2/terminal-dark.svg">
+  <img src="assets/profile-v2/terminal-light.svg" alt="Desktop, web, dan sistem AI lokal" width="960">
 </picture>
 
 Saya mahasiswa **Teknik Informatika** yang mengembangkan aplikasi desktop dan web. Fokus saya mencakup AI lokal, pengolahan citra, serta alat yang menyatukan beberapa layanan dalam satu antarmuka.
 
 [Proyek pilihan](#proyek-pilihan) · [Teknologi](#teknologi) · [Aktivitas GitHub](#aktivitas-github)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-v2/status-dark.svg">
+  <img src="assets/profile-v2/status-light.svg" alt="Desktop & web, ASR, LLM, TTS, Segmentasi k-means" width="960">
+</picture>
 
 ## Proyek pilihan
 
@@ -17,13 +29,21 @@ Saya mahasiswa **Teknik Informatika** yang mengembangkan aplikasi desktop dan we
 - [**Ecosystem**](https://github.com/Diska404/Private_Ecosystem_Web) — Hub lokal untuk pengelolaan layanan AI dan pemantauan perangkat melalui SignalDeck.
 - [**DevPulse**](https://github.com/Diska404/Projek_Portofolio) — Prototipe portofolio lokal yang dibangun dengan Next.js, React, dan TypeScript.
 
+### Arsitektur proyek
+
+- **Leva** · Audio masuk → pengenalan ucapan → model bahasa → sintesis suara.
+- **Ecosystem** · Hub lokal → layanan AI dan pemantauan perangkat melalui SignalDeck.
+
 ## Teknologi
 
 - **Software dan web** · Python, TypeScript, React, dan Next.js.
 - **AI lokal** · Integrasi ASR, model bahasa, dan TTS dalam proyek Leva.
 - **Computer vision** · Eksperimen pengolahan citra menggunakan Jupyter, Streamlit, dan segmentasi k-means.
 
-<img src="assets/profile/technology.svg" alt="Python, TypeScript, React, Next.js, Jupyter, Streamlit" width="665">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-v2/matrix-dark.svg">
+  <img src="assets/profile-v2/matrix-light.svg" alt="Python, TypeScript, React, Next.js, Jupyter, Streamlit, ASR, LLM, TTS" width="960">
+</picture>
 
 ## Aktivitas GitHub
 
@@ -48,3 +68,12 @@ Saya mahasiswa **Teknik Informatika** yang mengembangkan aplikasi desktop dan we
 </picture>
 
 [Kalender kontribusi GitHub](https://github.com/Diska404#contribution-graph) · [Versi statis](https://raw.githubusercontent.com/Diska404/Diska404/profile-data/snake-static.svg)
+
+[Diskusi teknis di Issues Leva](https://github.com/Diska404/Private_Assistant_AI/issues) · [Repositori GitHub](https://github.com/Diska404?tab=repositories)
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/profile-v2/footer-dark-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-v2/footer-light-static.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-v2/footer-dark.svg">
+  <img src="assets/profile-v2/footer-light.svg" alt="DISKA · PORTOFOLIO ENGINEERING" width="960">
+</picture>

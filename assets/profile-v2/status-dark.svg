@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="112" viewBox="0 0 960 112" role="img" aria-labelledby="title">
+<title id="title">APLIKASI — Desktop &amp; web · AI LOKAL — ASR, LLM, TTS · PENGOLAHAN CITRA — Segmentasi k-means</title>
+<rect x="0.5" y="0.5" width="311.0" height="98" rx="10" fill="#17253a" stroke="#2d4261"/>
+<path d="M17.0 16h278.0" stroke="#6fe2ed" opacity=".45"/>
+<text x="17.0" y="48" fill="#6fe2ed" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" letter-spacing="0.8">APLIKASI</text>
+<text x="17.0" y="78" fill="#eef6ff" font-family="system-ui, -apple-system, sans-serif" font-size="23" font-weight="630" letter-spacing="0">Desktop &amp; web</text>
+<rect x="324.5" y="0.5" width="311.0" height="98" rx="10" fill="#17253a" stroke="#2d4261"/>
+<path d="M341.0 16h278.0" stroke="#6fe2ed" opacity=".45"/>
+<text x="341.0" y="48" fill="#6fe2ed" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" letter-spacing="0.8">AI LOKAL</text>
+<text x="341.0" y="78" fill="#eef6ff" font-family="system-ui, -apple-system, sans-serif" font-size="23" font-weight="630" letter-spacing="0">ASR, LLM, TTS</text>
+<rect x="648.5" y="0.5" width="311.0" height="98" rx="10" fill="#17253a" stroke="#2d4261"/>
+<path d="M665.0 16h278.0" stroke="#6fe2ed" opacity=".45"/>
+<text x="665.0" y="48" fill="#6fe2ed" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" letter-spacing="0.8">PENGOLAHAN CITRA</text>
+<text x="665.0" y="78" fill="#eef6ff" font-family="system-ui, -apple-system, sans-serif" font-size="23" font-weight="630" letter-spacing="0">Segmentasi k-means</text>
+</svg>
